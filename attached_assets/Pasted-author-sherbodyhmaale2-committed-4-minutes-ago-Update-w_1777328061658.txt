@@ -1,0 +1,128 @@
+author
+sherbodyhmaale2
+committed
+4 minutes ago
+·
+Update website to correctly reference assets for GitHub Pages deployment
+Correct all asset paths in HTML and JavaScript files to use the `/pleaseworksite/` base path, ensuring proper loading of CSS, images, and scripts on GitHub Pages.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 889f6983-c3fb-4681-bb62-9ffe637cd2e9
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: e47fcdb6-cefb-44e2-bae8-7876ed820c92
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/1c1906a2-6134-43bc-8ce7-0cb6a5a481a6/889f6983-c3fb-4681-bb62-9ffe637cd2e9/882f06K
+Replit-Helium-Checkpoint-Created: true
+main
+1 parent 
+52f8ee5
+ commit 
+5a22fcd
+59 files changed
+
++409
+-409
+Lines changed: 409 additions & 409 deletions
+File tree
+Filter files…
+docs
+404.html
+areas
+bent-pine
+index.html
+castaway-cove
+index.html
+central-beach
+index.html
+fellsmere
+index.html
+florida-ridge
+index.html
+gifford
+index.html
+grand-harbor
+index.html
+indian-river-shores
+index.html
+john-s-island
+index.html
+orchid
+index.html
+riomar
+index.html
+roseland
+index.html
+sebastian
+index.html
+south-beach
+index.html
+the-moorings
+index.html
+vero-beach
+index.html
+vero-lake-estates
+index.html
+wabasso
+index.html
+winter-beach
+index.html
+assets
+AreaPage-sk-RPseJ.js
+Blog-Bt-gD-Sk.js
+BlogPost-Bj_8Nkah.js
+ChatBubble-246GnivI.js
+Contact-Cz_SvqX3.js
+Gallery-BgJKj1dQ.js
+Index-DGW4UhDj.js
+NotFound-BG9ffcxJ.js
+PageHero-BeSckmnp.js
+PageHero-DtUWfg5o.js
+PageLayout-BrQbinrI.js
+Privacy-6vKvX6sA.js
+QuoteForm-Bg-Uj8aW.js
+Reviews-aAGnU2NX.js
+SEO-BM5_L9Z4.js
+SEO-BrMSDtTT.js
+ServicePage-DxRsIBF4.js
+Terms-C0fTw-Rm.js
+index-BfDF7LqA.js
+index-Ml9fv1bS.js
+blog
+best-time-to-paint-exterior
+index.html
+cabinet-refinishing-guide
+index.html
+how-to-choose-paint-color
+index.html
+index.html
+interior-vs-exterior-paint
+index.html
+low-voc-paint-benefits
+index.html
+prep-makes-the-paint-job
+index.html
+contact
+index.html
+gallery
+index.html
+index.html
+privacy
+index.html
+reviews
+index.html
+services
+cabinet-refinishing
+index.html
+ceiling-services
+index.html
+commercial-painting
+index.html
+exterior-painting
+index.html
+interior-painting
+index.html
+pressure-washing
+index.html
+terms
+index.html
+Some content is hidden
+Large Commits have some content hidden by default. Use the searchbox below for content that may be hidden.
