@@ -3,12 +3,12 @@ import { services } from "@/data/site";
 import { Link } from "react-router-dom";
 
 const serviceImages: Record<string, string> = {
-  "interior-painting": "/gallery/softening-color.webp",
-  "exterior-painting": "/gallery/beautiful-new-look.webp",
-  "cabinet-refinishing": "/gallery/cabinet-kitchen.png",
-  "commercial-painting": "/gallery/how-we-do-it.webp",
-  "pressure-washing": "/gallery/i-like-it.webp",
-  "ceiling-services": "/gallery/ceiling-popcorn.png",
+  "interior-painting": `${import.meta.env.BASE_URL}gallery/softening-color.webp`,
+  "exterior-painting": `${import.meta.env.BASE_URL}gallery/beautiful-new-look.webp`,
+  "cabinet-refinishing": `${import.meta.env.BASE_URL}gallery/cabinet-kitchen.png`,
+  "commercial-painting": `${import.meta.env.BASE_URL}gallery/how-we-do-it.webp`,
+  "pressure-washing": `${import.meta.env.BASE_URL}gallery/i-like-it.webp`,
+  "ceiling-services": `${import.meta.env.BASE_URL}gallery/ceiling-popcorn.png`,
 };
 
 export const Services = () => {

@@ -6,10 +6,10 @@ export const Hero = () => {
     <section className="relative isolate min-h-screen overflow-hidden bg-secondary pt-20">
       <div className="absolute inset-0 -z-10">
         <picture>
-          <source media="(max-width: 768px)" srcSet="/gallery/storefront-mobile.webp" type="image/webp" />
-          <source srcSet="/gallery/storefront.webp" type="image/webp" />
+          <source media="(max-width: 768px)" srcSet={`${import.meta.env.BASE_URL}gallery/storefront-mobile.webp`} type="image/webp" />
+          <source srcSet={`${import.meta.env.BASE_URL}gallery/storefront.webp`} type="image/webp" />
           <img
-            src="/gallery/storefront.webp"
+            src={`${import.meta.env.BASE_URL}gallery/storefront.webp`}
             alt="Beautifully painted home exterior — Elite Painting Solutions, Vero Beach Florida"
             width={1920}
             height={1080}

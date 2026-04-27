@@ -50,12 +50,12 @@ export const About = () => {
 
         <div className="order-1 grid grid-cols-2 gap-4 lg:order-2">
           <PaintingPhoto
-            src="/gallery/transformation.webp"
+            src={`${import.meta.env.BASE_URL}gallery/transformation.webp`}
             alt="Beautiful interior repaint by Elite Painting Solutions"
             className="aspect-[3/4] translate-y-6"
           />
           <PaintingPhoto
-            src="/gallery/amazing.webp"
+            src={`${import.meta.env.BASE_URL}gallery/amazing.webp`}
             alt="Amazing room makeover with fresh, bright paint"
             className="aspect-[3/4]"
           />

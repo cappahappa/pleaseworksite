@@ -2,16 +2,16 @@ import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const photos = [
-  { src: "/gallery/how-about-that.webp", alt: "Bright, fresh interior repaint with crisp white walls" },
-  { src: "/gallery/definite-improvement.webp", alt: "A definite improvement — professional interior finish" },
-  { src: "/gallery/looks-amazing.webp", alt: "Looks amazing — Elite Painting Solutions craftsmanship" },
-  { src: "/gallery/all-done.webp", alt: "All done — finished room with a flawless wall finish" },
-  { src: "/gallery/finished.webp", alt: "Finished room — clean lines and crisp finish" },
-  { src: "/gallery/bad-boy-new-look.webp", alt: "Bold blue accent wall — brand new look" },
-  { src: "/gallery/very-nice.webp", alt: "Very nice finish on entryway and trim" },
-  { src: "/gallery/on-the-edge.webp", alt: "Detail work on a freshly painted porch railing" },
-  { src: "/gallery/ready-to-spray.webp", alt: "Prepped and masked, ready to spray for a flawless finish" },
-  { src: "/gallery/brand-new.webp", alt: "Brand new look on a refinished bathtub" },
+  { src: `${import.meta.env.BASE_URL}gallery/how-about-that.webp`, alt: "Bright, fresh interior repaint with crisp white walls" },
+  { src: `${import.meta.env.BASE_URL}gallery/definite-improvement.webp`, alt: "A definite improvement — professional interior finish" },
+  { src: `${import.meta.env.BASE_URL}gallery/looks-amazing.webp`, alt: "Looks amazing — Elite Painting Solutions craftsmanship" },
+  { src: `${import.meta.env.BASE_URL}gallery/all-done.webp`, alt: "All done — finished room with a flawless wall finish" },
+  { src: `${import.meta.env.BASE_URL}gallery/finished.webp`, alt: "Finished room — clean lines and crisp finish" },
+  { src: `${import.meta.env.BASE_URL}gallery/bad-boy-new-look.webp`, alt: "Bold blue accent wall — brand new look" },
+  { src: `${import.meta.env.BASE_URL}gallery/very-nice.webp`, alt: "Very nice finish on entryway and trim" },
+  { src: `${import.meta.env.BASE_URL}gallery/on-the-edge.webp`, alt: "Detail work on a freshly painted porch railing" },
+  { src: `${import.meta.env.BASE_URL}gallery/ready-to-spray.webp`, alt: "Prepped and masked, ready to spray for a flawless finish" },
+  { src: `${import.meta.env.BASE_URL}gallery/brand-new.webp`, alt: "Brand new look on a refinished bathtub" },
 ];
 
 export const Gallery = () => {
